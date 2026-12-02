@@ -61,7 +61,7 @@ People who have inspired me through their dedication to wildlife, conservation, 
 
   <div class="inspiration-card">
     <a href="https://www.berkshirehathaway.com/" target="_blank" rel="noopener noreferrer">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg?width=480" alt="Warren Buffett" onerror="this.style.visibility='hidden'" loading="lazy" decoding="async">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg?width=480" alt="Warren Buffett" loading="lazy" decoding="async">
       <div class="card-body">
         <p class="card-name">Warren Buffett</p>
         <p class="card-org">Berkshire Hathaway</p>
