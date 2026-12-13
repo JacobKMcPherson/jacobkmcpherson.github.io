@@ -13,27 +13,45 @@ about:
     - icon: github
       text: Github
       href: https://github.com/JacobKMcPherson
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/jacobkmcpherson.bsky.social
+    - icon: facebook
+      text: Facebook
+      href: https://facebook.com/jacobkmcpherson/
+    - icon: instagram
+      text: Instagram
+      href: https://instagram.com/jkmcpherson_25/
+    - icon: youtube
+      text: YouTube
+      href: https://youtube.com/@jacobkmcpherson
+    - icon: medium
+      text: Medium
+      href: https://jacobkmcpherson.medium.com/
+    - icon: substack
+      text: Substack
+      href: https://jacobkmcpherson.substack.com/
 ---
 
 ### Interests
 
-🌎 travel
+🌎 travel · 👟 running · 🏞️ mountains · 🎣 fishing · 🥍 lacrosse · 🎮 video games · 🎻 soundtracks · 🎥 cinema · 📚 reading · 🍳 cooking
 
-👟 running
+### Professional Societies
 
-🏞️ mountains
+- AAAS
+- APhA
+- ACCP
+- ASHP
+- ASM
+- IDSA
+- ASPET
+- Texas Exes
 
-🎣 fishing
+### Reading List
 
-🥍 lacrosse
-
-🎮 video games 
-
-🎻 soundtracks
-
-🎥 cinema
-
-📚 reading 
-
-🍳 cooking
+- The Economist
+- Baker Institute
+- The Texas Tribute
+- The Alcade
 
