@@ -12,7 +12,7 @@ format:
 :::
 
 ::: {.g-col-12 .g-col-md-8}
-# Welcome to My Personal Website
+# Home
 
 Welcome to my personal website! I'm Jacob K. McPherson, and this is where I share my research, thoughts, and professional activities.
 
