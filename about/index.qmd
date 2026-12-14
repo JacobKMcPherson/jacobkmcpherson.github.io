@@ -50,8 +50,8 @@ about:
 
 ### Reading List
 
-- The Economist
-- Baker Institute
-- The Texas Tribute
-- The Alcade
+- [The Economist](https://www.economist.com/)
+- [Baker Institute](https://www.bakerinstitute.org/)
+- [The Texas Tribune](https://www.texastribune.org/)
+- [The Alcalde](https://alcalde.texasexes.org/)
 
